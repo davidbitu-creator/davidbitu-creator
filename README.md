@@ -49,18 +49,6 @@ Meu foco hoje é desenvolvimento web. Vou de páginas em HTML, CSS e JavaScript 
 
 ---
 
-### 🛠️ Projetos
-
-| Projeto | O que é | Feito com |
-| --- | --- | --- |
-| **[OrbitalFlux](https://davidbitu-creator.github.io/OrbitalFlux/)** ([código](https://github.com/davidbitu-creator/OrbitalFlux)) | Explorador do Sistema Solar com os oito planetas em 3D | HTML5, CSS, JavaScript, Three.js |
-| **[Reino dos Sonhos](https://davidbitu-creator.github.io/Reino-dos-sonhos/)** ([código](https://github.com/davidbitu-creator/Reino-dos-sonhos)) | Plataforma de campanha de RPG, com contas, fichas e simulador de encontros | TypeScript, Supabase |
-| **[Spellbound](https://davidbitu-creator.github.io/Spellbound/)** ([código](https://github.com/davidbitu-creator/Spellbound)) | Controle de espaços de magia para D&D 5e, com backup em JSON | HTML5, CSS, JavaScript |
-| **[A Mãe do Fim](https://davidbitu-creator.github.io/m-e-do-fim-RPG/)** ([código](https://github.com/davidbitu-creator/m-e-do-fim-RPG)) | Ficha de combate em três fases, com dados, histórico e desfazer | HTML5, CSS, JavaScript |
-| **[Al'Lumiem Thistle](https://davidbitu-creator.github.io/Al-Lumiem/)** ([código](https://github.com/davidbitu-creator/Al-Lumiem)) | História de um personagem contada durante a rolagem | HTML5, CSS, JavaScript |
-
----
-
 ### 📬 Conecte-se comigo
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/davidbitu/)

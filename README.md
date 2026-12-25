@@ -12,7 +12,7 @@
 
 **Estudo Ciência da Computação e gosto de tirar ideias do papel em forma de site.**
 
-Meu foco hoje é desenvolvimento web. Vou de páginas em HTML, CSS e JavaScript puro a aplicativos com contas e banco de dados, e vários dos meus projetos são ferramentas para RPG de mesa. Procuro estágio ou primeiro emprego em TI.
+Meu foco hoje é desenvolvimento web. Vou de páginas em HTML, CSS e JavaScript puro a aplicativos com contas e banco de dados etc
 
 ---
 
@@ -20,9 +20,9 @@ Meu foco hoje é desenvolvimento web. Vou de páginas em HTML, CSS e JavaScript 
 
 - 📍 **Localização:** Brasília, DF - Brasil
 - 🎓 **Educação:** Bacharelado em Ciência da Computação (CEUB), 3º semestre
-- 💡 **Foco atual:** desenvolvimento web, aplicativos web e web design
+- 💡 **Foco atual:** desenvolvimento web, aplicativos web, web design e IA
 - 🔎 **Também me interessam:** ciência de dados, inteligência artificial e infraestrutura
-- 🌎 **Idiomas:** português e inglês fluente
+- 🌎 **Idiomas:** português (lingua nativa) e inglês fluente
 - 💼 **Disponível para:** estágio ou emprego presencial, híbrido ou remoto
 
 ---
